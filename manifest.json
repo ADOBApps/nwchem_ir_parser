@@ -1,0 +1,11 @@
+{
+  "name": "NWChem IR Parser",
+  "id": "nwchem_ir_parser",
+  "version": "1.0.0",
+  "author": "Acxel Orozco",
+  "description": "Extracts Projected Infra Red Intensities from NWChem outputs to .dat",
+  "type": "python",
+  "category": "tools",
+  "main": "__init__.py",
+  "dependencies": ["numpy", "matplotlib"]
+}
